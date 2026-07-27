@@ -1,1 +1,0 @@
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL+l6E4qk2ws5Y3zMQS3xu4u9cyKHKkjHD/CZoD3WVwQ m04tiria@outlook.com
